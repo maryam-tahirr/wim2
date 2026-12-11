@@ -16,7 +16,7 @@ export default function Experts() {
   return (
     <>
       <PageHero crumb="Industry Experts & Ambassadors" eyebrow="Contribute" wide title="Two ways to give your experience a wider reach." lead="Share expertise as an industry expert, or help WIM grow in your region as an ambassador." />
-      <section className="visual-break" aria-label="Leadership at Women In Mentoring"><div className="wrap"><figure className="visual-feature"><img src="/images/leadership.svg" alt="Illustration celebrating leadership and the WIM community" loading="lazy" decoding="async"/><figcaption>WIM · Building connections, creating opportunities</figcaption></figure></div></section>
+      <section className="visual-break" aria-label="Leadership at Women In Mentoring"><div className="wrap"><figure className="visual-feature"><img src="/images/speaker-keynote.jpg" alt="Illustration celebrating leadership and the WIM community" loading="lazy" decoding="async"/><figcaption>WIM · Building connections, creating opportunities</figcaption></figure></div></section>
 
 
       <section className="section" id="experts" aria-labelledby="exp-h">

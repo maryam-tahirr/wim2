@@ -18,7 +18,7 @@ export default function Him() {
           <Link to="/join-as-a-mentor" className="btn btn-ghost-light">Mentor a Future Leader</Link>
         </div>
       </PageHero>
-      <section className="visual-break" aria-label="Community at Women In Mentoring"><div className="wrap"><figure className="visual-feature"><img src="/images/community.svg" alt="Illustration celebrating community and the WIM community" loading="lazy" decoding="async"/><figcaption>WIM · Building connections, creating opportunities</figcaption></figure></div></section>
+      <section className="visual-break" aria-label="Community at Women In Mentoring"><div className="wrap"><figure className="visual-feature"><img src="/images/networking-execs.jpg" alt="Illustration celebrating community and the WIM community" loading="lazy" decoding="async"/><figcaption>WIM · Building connections, creating opportunities</figcaption></figure></div></section>
 
 
       <section className="section" aria-labelledby="what">

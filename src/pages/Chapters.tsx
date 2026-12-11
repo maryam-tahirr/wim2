@@ -8,7 +8,7 @@ export default function Chapters() {
   return (
     <>
       <PageHero crumb="Chapters" eyebrow="Chapters & global community" title="Born in Dubai. Connected by a shared purpose." lead="WIM's community reaches across regions, connecting people who believe professional growth is stronger when knowledge, encouragement and opportunity are shared. Our chapters help bring that purpose into local communities while remaining part of a wider network." />
-      <section className="visual-break" aria-label="Global at Women In Mentoring"><div className="wrap"><figure className="visual-feature"><img src="/images/global.svg" alt="Illustration celebrating global and the WIM community" loading="lazy" decoding="async"/><figcaption>WIM · Building connections, creating opportunities</figcaption></figure></div></section>
+      <section className="visual-break" aria-label="Global at Women In Mentoring"><div className="wrap"><figure className="visual-feature"><img src="/images/chapter-gathering.jpg" alt="Illustration celebrating global and the WIM community" loading="lazy" decoding="async"/><figcaption>WIM · Building connections, creating opportunities</figcaption></figure></div></section>
 
 
       <section className="section" aria-labelledby="explore">

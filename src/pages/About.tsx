@@ -7,7 +7,7 @@ export default function About() {
   return (
     <>
       <PageHero crumb="About WIM" eyebrow="About WIM" wide title="We started with a question. We're building a community around the answer." lead="What becomes possible when talented people no longer have to navigate their careers alone? Women In Mentoring was created to turn that question into action: through mentoring, connection, shared learning and access to opportunity." />
-      <section className="visual-break" aria-label="Community at Women In Mentoring"><div className="wrap"><figure className="visual-feature"><img src="/images/community.svg" alt="Illustration celebrating community and the WIM community" loading="lazy" decoding="async"/><figcaption>WIM · Building connections, creating opportunities</figcaption></figure></div></section>
+      <section className="visual-break" aria-label="Community at Women In Mentoring"><div className="wrap"><figure className="visual-feature"><img src="/images/wim-summit-group.jpg" alt="Illustration celebrating community and the WIM community" loading="lazy" decoding="async"/><figcaption>WIM · Building connections, creating opportunities</figcaption></figure></div></section>
 
 
       <section className="section" aria-labelledby="story">

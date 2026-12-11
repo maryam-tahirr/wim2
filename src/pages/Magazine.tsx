@@ -19,7 +19,7 @@ export default function Magazine() {
   return (
     <>
       <PageHero crumb="WIM Magazine" eyebrow="WIM Magazine & thought leadership" wide title="The stories our professions need to hear, told by the people shaping them." lead="WIM Magazine brings together interviews, expert perspectives, student voices and ideas across Law, Governance, Risk & Compliance, Legal Tech, leadership, wellbeing and the changing world of work. It is a platform for learning, sharing experience and making room for voices at every stage of the journey." />
-      <section className="visual-break" aria-label="Magazine at Women In Mentoring"><div className="wrap"><figure className="visual-feature"><img src="/images/magazine.svg" alt="Illustration celebrating magazine and the WIM community" loading="lazy" decoding="async"/><figcaption>WIM · Building connections, creating opportunities</figcaption></figure></div></section>
+      <section className="visual-break" aria-label="Magazine at Women In Mentoring"><div className="wrap"><figure className="visual-feature"><img src="/images/speaker-vision.jpg" alt="Illustration celebrating magazine and the WIM community" loading="lazy" decoding="async"/><figcaption>WIM · Building connections, creating opportunities</figcaption></figure></div></section>
 
 
       <section className="section" aria-labelledby="explore">

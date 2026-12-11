@@ -21,7 +21,7 @@ export default function Events() {
   return (
     <>
       <PageHero crumb="Events" eyebrow="Events" title="Some conversations change everything." lead="WIM events bring people together to learn, exchange ideas and build professional relationships. From focused roundtables to webinars, workshops and conference partnerships, each gathering is an opportunity to leave with a new perspective or a useful connection." />
-      <section className="visual-break" aria-label="Events at Women In Mentoring"><div className="wrap"><figure className="visual-feature"><img src="/images/events.svg" alt="Illustration celebrating events and the WIM community" loading="lazy" decoding="async"/><figcaption>WIM · Building connections, creating opportunities</figcaption></figure></div></section>
+      <section className="visual-break" aria-label="Events at Women In Mentoring"><div className="wrap"><figure className="visual-feature"><img src="/images/speaker-podium-1.jpg" alt="Illustration celebrating events and the WIM community" loading="lazy" decoding="async"/><figcaption>WIM · Building connections, creating opportunities</figcaption></figure></div></section>
 
 
       <section className="section" aria-labelledby="formats">

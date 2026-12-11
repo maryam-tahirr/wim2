@@ -19,7 +19,7 @@ export default function Contact() {
   return (
     <>
       <PageHero crumb="Contact" eyebrow="Contact" title="Let's start a conversation." lead="Whether you are interested in mentorship, want to contribute your expertise, are exploring a partnership or simply have a question, we would be glad to hear from you." />
-      <section className="visual-break" aria-label="Global at Women In Mentoring"><div className="wrap"><figure className="visual-feature"><img src="/images/global.svg" alt="Illustration celebrating global and the WIM community" loading="lazy" decoding="async"/><figcaption>WIM · Building connections, creating opportunities</figcaption></figure></div></section>
+      <section className="visual-break" aria-label="Global at Women In Mentoring"><div className="wrap"><figure className="visual-feature"><img src="/images/speaker-delegate.jpg" alt="Illustration celebrating global and the WIM community" loading="lazy" decoding="async"/><figcaption>WIM · Building connections, creating opportunities</figcaption></figure></div></section>
 
       <section className="section">
         <div className="wrap split top">

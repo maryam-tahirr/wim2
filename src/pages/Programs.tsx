@@ -8,7 +8,7 @@ export default function Programs() {
   return (
     <>
       <PageHero crumb="Programs" eyebrow="Programs & mentorship" title="Growth, with intention." lead="Professional growth should not be left to chance. WIM brings people together through structured mentoring, practical learning, community experiences and opportunities to contribute. Explore the pathways below and choose the one that fits your goals." />
-      <section className="visual-break" aria-label="Mentoring at Women In Mentoring"><div className="wrap"><figure className="visual-feature"><img src="/images/mentoring.svg" alt="Illustration celebrating mentoring and the WIM community" loading="lazy" decoding="async"/><figcaption>WIM · Building connections, creating opportunities</figcaption></figure></div></section>
+      <section className="visual-break" aria-label="Mentoring at Women In Mentoring"><div className="wrap"><figure className="visual-feature"><img src="/images/mentorship-dialogue.jpg" alt="Illustration celebrating mentoring and the WIM community" loading="lazy" decoding="async"/><figcaption>WIM · Building connections, creating opportunities</figcaption></figure></div></section>
 
 
       <section className="section" id="mentoring" aria-labelledby="mentee-h">

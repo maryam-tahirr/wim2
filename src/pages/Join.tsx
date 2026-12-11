@@ -15,7 +15,7 @@ export function JoinHub() {
   return (
     <>
       <PageHero crumb="Join WIM" eyebrow="Join WIM" title="What brings you to WIM?" lead="Choose the pathway that fits you and complete the relevant application or enquiry form." />
-      <section className="visual-break" aria-label="Careers at Women In Mentoring"><div className="wrap"><figure className="visual-feature"><img src="/images/careers.svg" alt="Illustration celebrating careers and the WIM community" loading="lazy" decoding="async"/><figcaption>WIM · Building connections, creating opportunities</figcaption></figure></div></section>
+      <section className="visual-break" aria-label="Careers at Women In Mentoring"><div className="wrap"><figure className="visual-feature"><img src="/images/speaker-delegate.jpg" alt="Illustration celebrating careers and the WIM community" loading="lazy" decoding="async"/><figcaption>WIM · Building connections, creating opportunities</figcaption></figure></div></section>
 
       <section className="section">
         <div className="wrap grid grid-3">

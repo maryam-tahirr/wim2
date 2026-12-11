@@ -22,7 +22,10 @@ export const SOCIALS: { label: string; url: string }[] = [
 ];
 
 /** Approved hero photography. Set src + alt once WIM supplies licensed or owned images. */
-export const HERO_IMAGE: { src: string; alt: string } | null = { src: "/images/community-hero.svg", alt: "Women in Mentoring community — abstract maroon and rose illustration of people connecting" };
+export const HERO_IMAGE: { src: string; alt: string } | null = {
+  src: "/images//wim-summit-group.jpg",
+  alt: "Women In Mentoring founder Sabrine Makkes with mentees, speakers, and community members at the WIM Legal Tech Summit",
+};
 
 /** Verified community metrics only. Leave empty until WIM supplies figures and an update date. */
 export const COMMUNITY_STATS: { value: string; label: string }[] = [];
