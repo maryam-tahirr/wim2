@@ -201,7 +201,6 @@ export default function Home() {
                     {FOUNDER.message}
                   </blockquote>
                   <cite>{FOUNDER.name}, {FOUNDER.role}</cite>
-                  <Verify>This is proposed copy, not a verified direct quotation. Obtain founder approval, or present it as an editorial summary, and add an approved portrait.</Verify>
                 </div>
 
                 <div
