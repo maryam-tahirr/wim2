@@ -171,18 +171,63 @@ export default function Home() {
       </section>
 
       {/* 6. Founder */}
+{/* 6. Founder */}
+
       <section className="section-tight" aria-labelledby="founder-h">
         <div className="wrap">
           <Reveal>
-            <div className="quote-block">
-              <p className="eyebrow" id="founder-h">Founder's message</p>
-              <blockquote>{FOUNDER.message}</blockquote>
-              <cite>{FOUNDER.name}, {FOUNDER.role}</cite>
-              <Verify>This is proposed copy, not a verified direct quotation. Obtain founder approval, or present it as an editorial summary, and add an approved portrait.</Verify>
+                              <p className="eyebrow" id="founder-h">
+                    Founder&apos;s Message
+                  </p>
+            <div className="quote-block" style={{ textAlign: "right" }}>
+              <div
+                style={{
+                  display: "grid",
+                  gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))",
+                  gap: "2.25rem",
+                  alignItems: "center",
+                }}
+              >
+                <div >
+
+                  <blockquote
+                    style={{
+                      textAlign: "right" ,
+                      fontSize: "clamp(1.05rem, 1.65vw, 1.35rem)",
+                      lineHeight: 1.48,
+                      marginInlineStart: "auto",
+                    }}
+                  >
+                    {FOUNDER.message}
+                  </blockquote>
+                  <cite>{FOUNDER.name}, {FOUNDER.role}</cite>
+                  <Verify>This is proposed copy, not a verified direct quotation. Obtain founder approval, or present it as an editorial summary, and add an approved portrait.</Verify>
+                </div>
+
+                <div
+                  style={{
+                    borderRadius: "1.1rem",
+                    overflow: "hidden",
+                    border: "3px solid rgba(255, 255, 255, 0.25)",
+                    boxShadow: "0 18px 36px rgba(0, 0, 0, 0.28)",
+                    maxWidth: "24rem",
+                    width: "100%",
+                    justifySelf: "center",
+                  }}
+                >
+                  <img
+                    src="/images/ceo.png"
+                    alt={`${FOUNDER.name}, ${FOUNDER.role}`}
+                    loading="lazy"
+                    decoding="async"
+                    style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
+                  />
+                </div>
+              </div>
             </div>
           </Reveal>
         </div>
-      </section>
+      </section>      
 
       {/* 7. Community stories */}
       <section className="section" aria-labelledby="stories-h">
