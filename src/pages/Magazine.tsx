@@ -329,12 +329,112 @@ export default function Magazine() {
               })}
             </div>
           )}
-
-          <Verify>
-            Ensure wim-magazine-vol-1.pdf and wim-magazine-vol-2.pdf are placed inside public/magazines/ before deployment.
-          </Verify>
         </div>
       </section>
+
+<section className="section bg-blush" aria-labelledby="mag-team">
+        <div className="wrap">
+          <SectionHead
+            eyebrow="Editorial team"
+            title={<span id="mag-team">The WIM Magazine Team</span>}
+          />
+          <div
+            style={{
+              display: "grid",
+              gridTemplateColumns: "repeat(auto-fit, minmax(220px, 260px))",
+              gap: "1.25rem",
+              justifyContent: "center",
+            }}
+          >
+            <Reveal>
+              <div
+                className="card card-hover"
+                style={{
+                  height: "100%",
+                  padding: "1.35rem 1.15rem",
+                  display: "flex",
+                  flexDirection: "column",
+                  alignItems: "center",
+                  textAlign: "center",
+                }}
+              >
+                <div
+                  style={{
+                    width: "100%",
+                    height: "12rem",
+                    borderRadius: "0.85rem",
+                    overflow: "hidden",
+                    marginBottom: "0.9rem",
+                    background: "var(--blush)",
+                  }}
+                >
+                  <img
+                    src="/images/mehek.webp"
+                    alt="Mahek Syed"
+                    loading="lazy"
+                    decoding="async"
+                    style={{
+                      width: "100%",
+                      height: "100%",
+                      objectFit: "cover",
+                      objectPosition: "50% 20%",
+                      display: "block",
+                    }}
+                  />
+                </div>
+                <h3 style={{ fontSize: "1.2rem", marginBottom: "0.35rem" }}>Mahek Syed</h3>
+                <p className="muted" style={{ fontSize: "0.9rem", lineHeight: 1.45 }}>
+                  Law Student at Middlesex University, Dubai.
+                </p>
+              </div>
+            </Reveal>
+
+            <Reveal>
+              <div
+                className="card card-hover"
+                style={{
+                  height: "100%",
+                  padding: "1.35rem 1.15rem",
+                  display: "flex",
+                  flexDirection: "column",
+                  alignItems: "center",
+                  textAlign: "center",
+                }}
+              >
+                <div
+                  style={{
+                    width: "12rem",
+                    height: "12rem",
+                    borderRadius: "0.85rem",
+                    overflow: "hidden",
+                    marginBottom: "0.9rem",
+                    background: "var(--blush)",
+                  }}
+                >
+                  <img
+                    src="/images/mariam.webp"
+                    alt="Mariam Elassy"
+                    loading="lazy"
+                    decoding="async"
+                    style={{
+                      width: "100%",
+                      height: "100%",
+                      objectFit: "cover",
+                      objectPosition: "50% 20%",
+                      display: "block",
+                    }}
+                  />
+                </div>
+                <h3 style={{ fontSize: "1.2rem", marginBottom: "0.35rem" }}>Mariam Elassy</h3>
+                <p className="muted" style={{ fontSize: "0.9rem", lineHeight: 1.45 }}>
+                  Interior Architecture &amp; Design student at Heriot Watt University
+                </p>
+              </div>
+            </Reveal>
+          </div>
+        </div>
+      </section>
+
 
       <section className="section bg-white" id="submit" aria-labelledby="contribute">
         <div className="wrap split top">
@@ -358,7 +458,6 @@ export default function Magazine() {
                   Submit Your Story
                 </Link>
               </p>
-              <Verify>Verify {EMAILS.editorial} and the current submission window.</Verify>
             </div>
           </Reveal>
         </div>

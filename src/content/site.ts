@@ -64,12 +64,19 @@ export const VALUES = [
 export const TIMELINE = [
   { when: "December 2024", what: "WIM founded in Dubai by Sabrine Makkes." },
   { when: "January 2025", what: "The team begins to take shape." },
-  { when: "February 2025", what: "WIM launches on LinkedIn and Instagram; early community growth and first partnership announcements." },
-  { when: "March 2025", what: "International Women's Day gathering and launch of WIM for HIM." },
-  { when: "April 2025", what: "WIM participates as an industry partner at the GLL Legal Tech and GC Summit." },
-  { when: "July 2025", what: "Partnership and regional chapter development milestones." },
-  { when: "August 2025", what: "Publication of WIM Magazine Volume I." },
-  { when: "Today", what: "A growing community connecting professionals and students across regions." },
+  { when: "February 2025", what: "WIM launches on LinkedIn and Instagram; early community growth and first partnership announcements. 250 members join within first few weeks." },
+  { when: "February 2025", what: "First partnership announced with GLL Legal Tech and GC Summit 2025." },
+  { when: "February 2025", what: "WIM Founder appears on Dubai TV." },
+  { when: "February 2025", what: "WIM features on the Legally Speaking Podcast with Robert Hanna" },
+  { when: "March 2025", what: "IWD Suhoor event with 30 members" },
+  { when: "March 2025", what: "GCC and Africa ambassadors announced." },
+  { when: "March 2025", what: "WIM for HIM launches." },
+  { when: "April 2025", what: "WIM co-hosts GLL Legal Tech and GC Summit as Official Industry Partner." },
+  { when: "April 2025", what: "GCC and Africa ambassadors announced." },
+  { when: "April 2025", what: "WIM for HIM launches." },
+  { when: "July 2025", what: "Partnership with Middlesex University Dubai. Chapters in Egypt, South Africa, Kenya, GCC and West Africa launched." },
+  { when: "August 2025", what: "WIM Magazine Volume 1 published." },
+  { when: "Today", what: "2,000 members. 300 WhatsApp community members. 10 global chapters. Growing every day." },
 ];
 
 /** Names publicly featured on WIM pages. Roles and consent must be confirmed before they are shown. */
@@ -112,11 +119,33 @@ export const EVENT_TYPES = [
 
 export type PastEvent = { title: string; date?: string; type: string; topic: string; note: string };
 export const PAST_EVENTS: PastEvent[] = [
-  { title: "GLL Legal Tech and GC Summit", date: "April 2025", type: "Conferences and summits", topic: "Legal Tech", note: "WIM took part as an industry partner." },
-  { title: "International Women's Day Suhoor", date: "March 2025", type: "Networking and community gatherings", topic: "Community", note: "WIM's International Women's Day gathering." },
-  { title: "WIM x MDX Career Fair", type: "University and campus events", topic: "Careers", note: "A career-focused campus collaboration." },
-  { title: "Bespoke Global Litigation Summit", type: "Conferences and summits", topic: "Law", note: "A conference appearance referenced on WIM's public pages." },
-];
+ {
+    title: "WIM x GLL Legal Tech and GC Summit",
+    date: "April 2025",
+    type: "Conferences and summits",
+    topic: "Legal Tech",
+    note: "Held in Dubai with WIM as Official Industry Partner, featuring Founder Sabrine Makkes on stage as a thought leader alongside the WIM crew exploring the evolving role of technology in law.",
+  },
+  {
+    title: "International Women's Day Suhoor",
+    date: "March 2025",
+    type: "Networking and community gatherings",
+    topic: "Community",
+    note: "An intimate Dubai gathering bringing together thirty WIM members for warm conversation and meaningful community connection.",
+  },
+  // {
+  //   title: "WIM x MDX Career Fair",
+  //   type: "University and campus events",
+  //   topic: "Careers",
+  //   note: "A career-focused campus collaboration.",
+  // },
+  {
+    title: "Bespoke Global Litigation Summit",
+    date: "2025",
+    type: "Conferences and summits",
+    topic: "Law",
+    note: "Held in Dubai with WIM participating as Education Partner at one of the region's leading litigation conferences.",
+  },];
 
 export const MAGAZINE_TOPICS = ["Law", "Governance, Risk & Compliance", "Legal Tech", "Leadership", "Wellbeing", "Career development"];
 
@@ -130,13 +159,48 @@ export const PARTNER_AREAS = [
 ];
 
 export const CHAPTER_REGIONS = [
-  { name: "Dubai", status: "Where WIM began", text: "WIM was founded in Dubai in December 2024 and its community grew from here.", confirmed: true },
-  { name: "GCC", status: "To be confirmed", text: "", confirmed: false },
-  { name: "United Kingdom", status: "To be confirmed", text: "", confirmed: false },
-  { name: "Egypt", status: "To be confirmed", text: "", confirmed: false },
-  { name: "South Africa", status: "To be confirmed", text: "", confirmed: false },
-  { name: "Kenya", status: "To be confirmed", text: "", confirmed: false },
-  { name: "West Africa", status: "To be confirmed", text: "", confirmed: false },
+{
+    name: "Dubai",
+    status: "Headquarters · Where WIM began",
+    text: "Where WIM began. Home to our in-person events, the editorial team and the WIM Magazine—a global hub where legal professionals from over 10 nationalities work side by side.",
+    confirmed: true,
+  },
+  {
+    name: "GCC",
+    status: "Ambassador: Mehwish Sarwar",
+    text: "Led by Ambassador Mehwish Sarwar, who brings fifteen-plus years in Marketing, PR, Corporate Communications and Events across the Gulf, collaborating with C-suite executives, government entities and industry leaders to build WIM's presence across the region.",
+    confirmed: true,
+  },
+  {
+    name: "UK",
+    status: "Ambassador: Aruna Verma",
+    text: "Led by Ambassador Aruna Verma, a distinguished lawyer, associate professor, and Campus Dean at The University of Law, Moorgate, London, shaping the next generation of legal professionals through academic leadership and practical legal expertise.",
+    confirmed: true,
+  },
+  {
+    name: "France",
+    status: "Ambassador: Marie Chateau",
+    text: "Led by Ambassador Marie Chateau, an accomplished Ethics & Compliance legal counsel with international project management experience who champions WIM's growing presence and impact across France as a mentor and E&C voice.",
+    confirmed: true,
+  },
+  {
+    name: "Egypt",
+    status: "Ambassador: Sally Farid",
+    text: "Led by Ambassador Sally Farid, a seasoned cross-industry professional with strategic vision and a people-first approach, driving WIM's mission of mentorship, inclusive leadership and next-generation empowerment in Egypt.",
+    confirmed: true,
+  },
+  {
+    name: "South Africa",
+    status: "Ambassador: Joyce Nkini-Iwisi",
+    text: "Led by Ambassador Joyce Nkini-Iwisi, Principal in Compliance and Corporate Investigations at Control Risks in Johannesburg (formerly PwC and EY), bringing eighteen years of forensic accounting and investigations experience across Africa, Europe, the Americas and Asia.",
+    confirmed: true,
+  },
+  {
+    name: "Kenya",
+    status: "Ambassadors: Dr. Elizabeth Kalunda & Polly Mwangi",
+    text: "Co-led by Dr. Elizabeth Kalunda (Associate Professor of Finance & Acting Deputy Vice Chancellor of Finance and Operations at USIU-Africa, Vice Chairman of ICPAK, PhD from the University of Nairobi) and Polly Mwangi (HR and Coaching Specialist with twenty-plus years across talent development and coaching, formerly at Ernst & Young and Sucafina).",
+    confirmed: true,
+  }
 ];
 
 export type FaqCategory = { category: string; items: { q: string; a: string; verify?: string }[] };

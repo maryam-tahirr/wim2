@@ -14,7 +14,6 @@ export default function Chapters() {
       <section className="section" aria-labelledby="explore">
         <div className="wrap">
           <SectionHead eyebrow="Explore our chapters" title={<span id="explore">Where WIM is connected</span>} />
-          <Verify>Public WIM pages reference Dubai, GCC, United Kingdom, Egypt, South Africa, Kenya and West Africa in different places. Confirm the official list and whether each is an active chapter, regional network or developing presence, then add region, lead, introduction, activities, contact route and social links. Only confirmed locations appear when WIM_SHOW_VERIFY=false.</Verify>
           <div className="grid grid-3 mt-1">
             {regions.map((r) => (
               <Reveal key={r.name}>

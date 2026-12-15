@@ -49,7 +49,6 @@ export default function About() {
           <div>
             <p className="eyebrow">Our journey</p>
             <h2 id="journey">From a question to a community.</h2>
-            <Verify>Confirm all dates and descriptions in this timeline before launch.</Verify>
           </div>
           <Timeline items={TIMELINE} />
         </div>

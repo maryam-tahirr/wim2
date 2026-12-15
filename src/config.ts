@@ -23,7 +23,7 @@ export const SOCIALS: { label: string; url: string }[] = [
 
 /** Approved hero photography. Set src + alt once WIM supplies licensed or owned images. */
 export const HERO_IMAGE: { src: string; alt: string } | null = {
-  src: "/images//wim-summit-group.jpg",
+  src: "/images/community-milestone.jpg", 
   alt: "Women In Mentoring founder Sabrine Makkes with mentees, speakers, and community members at the WIM Legal Tech Summit",
 };
 

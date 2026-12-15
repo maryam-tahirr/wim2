@@ -126,6 +126,33 @@ export function Header() {
   );
 }
 
+function LinkedInIcon() {
+  return (
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19ZM8.34 17.34V10.67H6.12V17.34H8.34ZM7.23 9.75C8 9.75 8.48 9.24 8.48 8.61C8.47 7.96 8 7.47 7.25 7.47C6.5 7.47 6 7.96 6 8.61C6 9.24 6.48 9.75 7.22 9.75H7.23ZM18 17.34V13.59C18 11.58 16.93 10.64 15.5 10.64C14.35 10.64 13.83 11.27 13.54 11.72V10.67H11.33C11.36 11.15 11.33 17.34 11.33 17.34H13.54V13.62C13.54 13.42 13.55 13.22 13.61 13.08C13.77 12.68 14.13 12.27 14.74 12.27C15.53 12.27 15.79 12.87 15.79 13.75V17.34H18Z" />
+    </svg>
+  );
+}
+
+function InstagramIcon() {
+  return (
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <rect x="2.5" y="2.5" width="19" height="19" rx="5" />
+      <circle cx="12" cy="12" r="4" />
+      <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+    </svg>
+  );
+}
+
+function MailIcon() {
+  return (
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <rect x="2.5" y="4.5" width="19" height="15" rx="2.5" />
+      <path d="M3.5 6L12 12.5L20.5 6" />
+    </svg>
+  );
+}
+
 export function Footer() {
   return (
     <footer className="site-footer">
@@ -138,25 +165,80 @@ export function Footer() {
             </p>
             {SOCIAL_LINKS.length > 0 && (
               <ul style={{ display: "flex", gap: "1rem", marginTop: "1.2rem" }} aria-label="Social media">
-                {SOCIAL_LINKS.map((s) => <li key={s.label}><a href={s.url} target="_blank" rel="noopener noreferrer">{s.label}<span className="sr-only"> (opens in a new tab)</span></a></li>)}
+                {SOCIAL_LINKS.map((s) => (
+                  <li key={s.label}>
+                    <a href={s.url} target="_blank" rel="noopener noreferrer">
+                      {s.label}
+                      <span className="sr-only"> (opens in a new tab)</span>
+                    </a>
+                  </li>
+                ))}
               </ul>
             )}
           </div>
           <nav aria-labelledby="f-nav">
             <h2 id="f-nav">Explore</h2>
-            <ul>{FOOTER_LINKS.map((l) => <li key={l.to}><Link to={l.to}>{l.label}</Link></li>)}</ul>
+            <ul>
+              {FOOTER_LINKS.map((l) => (
+                <li key={l.to}>
+                  <Link to={l.to}>{l.label}</Link>
+                </li>
+              ))}
+            </ul>
           </nav>
           <nav aria-labelledby="f-join">
             <h2 id="f-join">Community pathways</h2>
-            <ul>{JOIN_PATHWAYS.map((l) => <li key={l.to}><Link to={l.to}>{l.label}</Link></li>)}</ul>
+            <ul>
+              {JOIN_PATHWAYS.map((l) => (
+                <li key={l.to}>
+                  <Link to={l.to}>{l.label}</Link>
+                </li>
+              ))}
+            </ul>
           </nav>
           <div>
             <h2>Contact</h2>
             <ul>
-              <li><a href={`mailto:${EMAILS.general}`}>{EMAILS.general}</a></li>
-              <li><a href={`mailto:${EMAILS.partnership}`}>{EMAILS.partnership}</a></li>
-              <li><a href={`mailto:${EMAILS.editorial}`}>{EMAILS.editorial}</a></li>
               <li><Link to="/contact">Send an enquiry</Link></li>
+            </ul>
+            <h2 style={{ marginTop: "1.2rem" }}>Find us on</h2>
+            <ul style={{ display: "flex", flexDirection: "column", gap: "0.6rem" }}>
+              <li>
+                <a
+                  href="https://www.linkedin.com/company/women-in-mentoring"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{ display: "inline-flex", alignItems: "center", gap: "0.5rem" }}
+                >
+                  <LinkedInIcon />
+                  <span>Women In Mentoring</span>
+                  <span className="sr-only"> on LinkedIn (opens in a new tab)</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.instagram.com/womeninmentoring"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{ display: "inline-flex", alignItems: "center", gap: "0.5rem" }}
+                >
+                  <InstagramIcon />
+                  <span>@womeninmentoring</span>
+                  <span className="sr-only"> on Instagram (opens in a new tab)</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="mailto:info@womeninmentoring.org"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{ display: "inline-flex", alignItems: "center", gap: "0.5rem" }}
+                >
+                  <MailIcon />
+                  <span>info@womeninmentoring.org</span>
+                  <span className="sr-only"> (opens in a new tab)</span>
+                </a>
+              </li>
             </ul>
           </div>
         </div>
@@ -171,6 +253,9 @@ export function Footer() {
     </footer>
   );
 }
+
+
+
 
 export function BackToTop() {
   const [show, setShow] = useState(false);

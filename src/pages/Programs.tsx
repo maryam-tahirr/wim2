@@ -39,7 +39,6 @@ export default function Programs() {
               <h3 style={{ marginTop: ".8rem" }}>WIM Ambassador Programme</h3>
               <p>Bring the WIM spirit to your community. Ambassadors help build local relationships, raise awareness of WIM, connect professionals and students, and support activities that reflect the needs of their region.</p>
               <p className="mt-1"><Link to="/experts-and-ambassadors#ambassadors" className="link-arrow">Apply to Be a WIM Ambassador <Icon name="arrow" size={16} /></Link></p>
-              <Verify>Publish responsibilities, selection criteria, time commitment and term length.</Verify>
             </article></Reveal>
             <Reveal><article className="card card-hover" style={{ height: "100%" }}>
               <span className="badge badge-active">Industry experts</span>
@@ -69,7 +68,7 @@ export default function Programs() {
         </div>
       </section>
 
-      {SHOW_VERIFY && (
+      {/* {SHOW_VERIFY && (
         <section className="section" aria-labelledby="planned-h">
           <div className="wrap">
             <SectionHead eyebrow="In development" title={<span id="planned-h">Planned programmes</span>} lead="WIM's public Programs page references the programmes below. None is presented as open for applications until WIM confirms its status." />
@@ -86,7 +85,7 @@ export default function Programs() {
             </div>
           </div>
         </section>
-      )}
+      )} */}
       <ClosingCTA />
     </>
   );
