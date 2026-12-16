@@ -4,8 +4,10 @@ declare const __FORM_ENDPOINT__: string;
 declare const __SHOW_VERIFY__: string;
 
 export const SITE_URL: string = __SITE_URL__;
-/** HTTPS endpoint that accepts JSON POSTs (Supabase Edge Function, Formspree, etc.). Empty = not configured. */
-export const FORM_ENDPOINT: string = __FORM_ENDPOINT__;
+/** HTTPS endpoint that accepts JSON POSTs (Formspree). Defaults to the live Formspree endpoint if unset at build time. */
+export const FORM_ENDPOINT: string =
+  (typeof __FORM_ENDPOINT__ !== "undefined" && __FORM_ENDPOINT__.trim()) ||
+  "https://formspree.io/f/xyejjavl";
 /** Pre-launch flag: shows amber "To verify" notes and unconfirmed items. Set WIM_SHOW_VERIFY=false for launch. */
 export const SHOW_VERIFY: boolean = __SHOW_VERIFY__ !== "false";
 
@@ -23,7 +25,7 @@ export const SOCIALS: { label: string; url: string }[] = [
 
 /** Approved hero photography. Set src + alt once WIM supplies licensed or owned images. */
 export const HERO_IMAGE: { src: string; alt: string } | null = {
-  src: "/images/community-milestone.jpg", 
+  src: "/images/community-milestone.jpg",
   alt: "Women In Mentoring founder Sabrine Makkes with mentees, speakers, and community members at the WIM Legal Tech Summit",
 };
 
