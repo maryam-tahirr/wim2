@@ -79,8 +79,32 @@ export const TIMELINE = [
   { when: "Today", what: "2,000 members. 300 WhatsApp community members. 10 global chapters. Growing every day." },
 ];
 
+export type TeamMember = {
+  name: string;
+  role: string;
+  affiliation?: string;
+};
+
+export const TEAM_MEMBERS: TeamMember[] = [
+  { name: "Maryam Tahir", role: "IT Lead" },
+  { name: "Maxine Herrera", role: "IT Team Member" },
+  { name: "Sadaf Qureshi", role: "Social Media Team", affiliation: "De Montfort University" },
+  { name: "Ron Emmanuel T. Dizon", role: "Social Media Team", affiliation: "De Montfort University" },
+  { name: "Sahar Abdel Hadi", role: "Social Media Team" },
+  { name: "Aanya Churiwala", role: "Social Media Team" },
+  { name: "Tyra", role: "Social Media Team" },
+];
+
 /** Names publicly featured on WIM pages. Roles and consent must be confirmed before they are shown. */
-export const TEAM_TO_VERIFY = ["Muhsina Mustafa", "Sahar Abdelhadi", "Mahek Syed", "Lavisha Changlani", "Aanya Churiwala", "Benedetta Bignotti", "Maryam Zia", "Dunia Abdelrahim"];
+export const TEAM_TO_VERIFY = [
+  // "Muhsina Mustafa",
+  // "Mahek Syed",
+  // "Lavisha Changlani",
+  // "Benedetta Bignotti",
+  // "Maryam Zia",
+  // "Dunia Abdelrahim",
+];
+
 
 export const MENTEE_JOURNEY = [
   { title: "Apply", text: "Tell us about your background, interests, goals and what you hope to gain from mentoring." },

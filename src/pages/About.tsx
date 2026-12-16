@@ -1,6 +1,6 @@
 import { Link } from "../router";
 import { ClosingCTA, PageHero, Reveal, SectionHead, Timeline, Verify } from "../components/ui";
-import { FOUNDER, TEAM_TO_VERIFY, TIMELINE, VALUES } from "../content/site";
+import { FOUNDER, TEAM_TO_VERIFY, TIMELINE, VALUES , TEAM_MEMBERS} from "../content/site";
 import { SHOW_VERIFY } from "../config";
 
 export default function About() {
@@ -56,24 +56,39 @@ export default function About() {
 
       <section className="section" aria-labelledby="people">
         <div className="wrap">
-          <SectionHead eyebrow="Meet the people behind WIM" title={<span id="people">A community is built by the people who show up.</span>} lead="Our team, ambassadors and advisors help bring WIM's mission to life in their regions and areas of expertise." />
-          <div className="grid grid-3">
-            <Reveal>
-              <article className="card card-hover" style={{ height: "100%" }}>
-                <span className="badge">Founder</span>
-                <h3 style={{ marginTop: ".9rem" }}>{FOUNDER.name}</h3>
-                <p className="muted">{FOUNDER.role}</p>
-                <p className="mt-1" style={{ fontSize: ".95rem" }}>Founded WIM in Dubai in December 2024.</p>
-                <Verify>Add an approved portrait, biography and LinkedIn link.</Verify>
-              </article>
-            </Reveal>
-            {SHOW_VERIFY && TEAM_TO_VERIFY.map((n) => (
-              <article className="card" key={n} style={{ borderStyle: "dashed" }}>
-                <h3>{n}</h3>
-                <Verify>Publicly featured on WIM pages. Confirm spelling, WIM role, professional title, region and consent before showing.</Verify>
-              </article>
-            ))}
-          </div>
+  <SectionHead
+    eyebrow="Meet the people behind WIM"
+    title={<span id="people">A community is built by the people who show up.</span>}
+    lead="Our team, ambassadors and advisors help bring WIM's mission to life in their regions and areas of expertise."
+  />
+  <div className="grid grid-3">
+    <Reveal>
+      <article className="card card-hover" style={{ height: "100%" }}>
+        <span className="badge">Founder</span>
+        <h3 style={{ marginTop: ".9rem" }}>{FOUNDER.name}</h3>
+        <p className="muted">{FOUNDER.role}</p>
+        <p className="mt-1" style={{ fontSize: ".95rem" }}>Founded WIM in Dubai in December 2024.</p>
+      </article>
+    </Reveal>
+
+    {TEAM_MEMBERS.map((member) => (
+      <Reveal key={member.name}>
+        <article className="card card-hover" style={{ height: "100%" }}>
+          <h3 style={{ marginTop: ".25rem" }}>{member.name}</h3>
+          <p className="muted">{member.role}</p>
+          {member.affiliation && (
+            <p className="mt-1" style={{ fontSize: ".95rem" }}>{member.affiliation}</p>
+          )}
+        </article>
+      </Reveal>
+    ))}
+
+    {SHOW_VERIFY && TEAM_TO_VERIFY.map((n) => (
+      <article className="card" key={n} style={{ borderStyle: "dashed" }}>
+        <h3>{n}</h3>
+      </article>
+    ))}
+  </div>
           <p className="mt-3 row"><Link to="/join" className="btn btn-primary">Join WIM</Link><Link to="/partnerships" className="btn btn-outline">Work with WIM</Link></p>
         </div>
       </section>
