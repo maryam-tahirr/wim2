@@ -92,7 +92,9 @@ export const TEAM_MEMBERS: TeamMember[] = [
   { name: "Ron Emmanuel T. Dizon", role: "Social Media Team", affiliation: "De Montfort University" },
   { name: "Sahar Abdel Hadi", role: "Social Media Team" },
   { name: "Aanya Churiwala", role: "Social Media Team" },
-  { name: "Tyra", role: "Social Media Team" },
+  { name: "Tyra Anne Mhiel Ramos", role: "Social Media Team", affiliation: "De Montfort University" },
+  { name: "Jecy Mharllie NAccor", role: "Social Media Team", affiliation: "Middlesex University" },
+  
 ];
 
 /** Names publicly featured on WIM pages. Roles and consent must be confirmed before they are shown. */
