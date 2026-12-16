@@ -61,7 +61,6 @@ export function JoinMentee() {
             <p className="eyebrow">How to get started</p>
             <h2 id="how">Three simple steps.</h2>
             <p className="lead mt-1">Student membership is described as free on WIM's public website.</p>
-            <Verify>Confirm current eligibility and membership terms, including that student membership is free, before launch.</Verify>
           </div>
           <Steps items={[
             { title: "Complete the application", text: "Share accurate information about your goals and interests." },

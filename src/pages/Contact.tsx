@@ -40,7 +40,6 @@ export default function Contact() {
             ) : (
               <p className="muted mt-1">Follow WIM on LinkedIn and Instagram for community stories, event announcements, new opportunities and updates from across our network.</p>
             )}
-            <Verify>Confirm and add the official LinkedIn and Instagram URLs in src/config.ts.</Verify>
             <p className="mt-2 muted">Looking for quick answers? <Link to="/faqs" style={{ color: "var(--maroon)", fontWeight: 600 }}>Read the FAQs</Link>.</p>
           </div>
           <div className="form-card">

@@ -20,14 +20,140 @@ export default function Partnerships() {
           </div>
         </div>
       </section>
+ 
+<section className="section partner-section" aria-labelledby="partner-gallery">
+  <div className="wrap">
+    <SectionHead
+      eyebrow="Our collaborators"
+      title={<span id="partner-gallery">Partnerships in action.</span>}
+      lead="A selection of collaborations featured by Women In Mentoring."
+    />
+    <div className="partner-grid">
+      <Reveal>
+        <article className="partner-card">
+          <div className="partner-art">
+            <img src="/images/gll.png" loading="lazy" alt="GLL Global Leaders League" />
+          </div>
+          <div className="partner-copy">
+            <span className="eyebrow">Community partner</span>
+            <h3>GLL Global Leaders League</h3>
+            <p>Official Industry Partner · Legal Tech and GC Summit 2025</p>
+          </div>
+        </article>
+      </Reveal>
 
-      <section className="section partner-section" aria-labelledby="partner-gallery"><div className="wrap"><SectionHead eyebrow="Our collaborators" title={<span id="partner-gallery">Partnerships in action.</span>} lead="A selection of collaborations featured by Women In Mentoring."/><div className="partner-grid"><Reveal><article className="partner-card"><div className="partner-art"><img src="/images//doc/conference.webp" loading="lazy" alt="WIM partnership conference"/></div><div className="partner-copy"><span className="eyebrow">Community partner</span><h3>GLL Global Leaders League</h3><p>Official Industry Partner · Legal Tech and GC Summit 2025</p></div></article></Reveal><Reveal><article className="partner-card"><div className="partner-art"><img src="/images//doc/team.webp" loading="lazy" alt="WIM community event"/></div><div className="partner-copy"><span className="eyebrow">Community partner</span><h3>Middlesex University Dubai</h3><p>Mentoring opportunities for students and graduates</p></div></article></Reveal><Reveal><article className="partner-card"><div className="partner-art"><img src="/images//doc/event-stage.webp" loading="lazy" alt="WIM speaking event"/></div><div className="partner-copy"><span className="eyebrow">Community partner</span><h3>Bespoke Global Litigation Summit</h3><p>Education Partner · 2025</p></div></article></Reveal><Reveal><article className="partner-card"><div className="partner-art"><img src="/images//doc/conference.webp" loading="lazy" alt="WIM partnership conference"/></div><div className="partner-copy"><span className="eyebrow">Community partner</span><h3>ISACA Cairo Chapter</h3><p>Leadership and GRC webinar collaboration</p></div></article></Reveal><Reveal><article className="partner-card"><div className="partner-art"><img src="/images//doc/team.webp" loading="lazy" alt="WIM community event"/></div><div className="partner-copy"><span className="eyebrow">Community partner</span><h3>HumanKind</h3><p>Neurodiversity and disability inclusion</p></div></article></Reveal><Reveal><article className="partner-card"><div className="partner-art"><img src="/images//doc/event-stage.webp" loading="lazy" alt="WIM speaking event"/></div><div className="partner-copy"><span className="eyebrow">Community partner</span><h3>Walsh College UAE</h3><p>Mentorship, education and community growth</p></div></article></Reveal><Reveal><article className="partner-card"><div className="partner-art"><img src="/images//doc/conference.webp" loading="lazy" alt="WIM partnership conference"/></div><div className="partner-copy"><span className="eyebrow">Community partner</span><h3>Achromic Point</h3><p>International arbitration and litigation conference access</p></div></article></Reveal><Reveal><article className="partner-card"><div className="partner-art"><img src="/images//doc/team.webp" loading="lazy" alt="WIM community event"/></div><div className="partner-copy"><span className="eyebrow">Community partner</span><h3>DIFC Academy</h3><p>Compliance Series · 2025</p></div></article></Reveal><Reveal><article className="partner-card"><div className="partner-art"><img src="/images//doc/event-stage.webp" loading="lazy" alt="WIM speaking event"/></div><div className="partner-copy"><span className="eyebrow">Community partner</span><h3>The Royal Club (UK)</h3><p>Royal Awards for sustainable leadership</p></div></article></Reveal></div><p className="partner-source">Partnership descriptions based on the official WIM partnerships page. Logos have not been reproduced without approved brand assets.</p></div></section>
-      <section className="section bg-white" aria-labelledby="why">
+      <Reveal>
+        <article className="partner-card">
+          <div className="partner-art">
+            <img src="/images/mdu.webp" loading="lazy" alt="Middlesex University Dubai" />
+          </div>
+          <div className="partner-copy">
+            <span className="eyebrow">Community partner</span>
+            <h3>Middlesex University Dubai</h3>
+            <p>Mentoring opportunities for students and graduates</p>
+          </div>
+        </article>
+      </Reveal>
+
+      <Reveal>
+        <article className="partner-card">
+          <div className="partner-art">
+            <img src="/images/bgls.jpeg" loading="lazy" alt="Bespoke Global Litigation Summit" />
+          </div>
+          <div className="partner-copy">
+            <span className="eyebrow">Community partner</span>
+            <h3>Bespoke Global Litigation Summit</h3>
+            <p>Education Partner · 2025</p>
+          </div>
+        </article>
+      </Reveal>
+
+      <Reveal>
+        <article className="partner-card">
+          <div className="partner-art">
+            <img src="/images/isaca.png" loading="lazy" alt="ISACA Cairo Chapter" />
+          </div>
+          <div className="partner-copy">
+            <span className="eyebrow">Community partner</span>
+            <h3>ISACA Cairo Chapter</h3>
+            <p>Leadership and GRC webinar collaboration</p>
+          </div>
+        </article>
+      </Reveal>
+
+      <Reveal>
+        <article className="partner-card">
+          <div className="partner-art">
+            <img src="/images/humankind.png" loading="lazy" alt="HumanKind" />
+          </div>
+          <div className="partner-copy">
+            <span className="eyebrow">Community partner</span>
+            <h3>HumanKind</h3>
+            <p>Neurodiversity and disability inclusion</p>
+          </div>
+        </article>
+      </Reveal>
+
+      <Reveal>
+        <article className="partner-card">
+          <div className="partner-art">
+            <img src="/images/walsh.png" loading="lazy" alt="Walsh College UAE" />
+          </div>
+          <div className="partner-copy">
+            <span className="eyebrow">Community partner</span>
+            <h3>Walsh College UAE</h3>
+            <p>Mentorship, education and community growth</p>
+          </div>
+        </article>
+      </Reveal>
+
+      <Reveal>
+        <article className="partner-card">
+          <div className="partner-art">
+            <img src="/images/achromatic.jpg" loading="lazy" alt="Achromic Point" />
+          </div>
+          <div className="partner-copy">
+            <span className="eyebrow">Community partner</span>
+            <h3>Achromic Point</h3>
+            <p>International arbitration and litigation conference access</p>
+          </div>
+        </article>
+      </Reveal>
+
+      <Reveal>
+        <article className="partner-card">
+          <div className="partner-art">
+            <img src="/images/difc.png" loading="lazy" alt="DIFC Academy" />
+          </div>
+          <div className="partner-copy">
+            <span className="eyebrow">Community partner</span>
+            <h3>DIFC Academy</h3>
+            <p>Compliance Series · 2025</p>
+          </div>
+        </article>
+      </Reveal>
+
+      <Reveal>
+        <article className="partner-card">
+          <div className="partner-art">
+            <img src="/images/royal.jpg" loading="lazy" alt="The Royal Club (UK)" />
+          </div>
+          <div className="partner-copy">
+            <span className="eyebrow">Community partner</span>
+            <h3>The Royal Club (UK)</h3>
+            <p>Royal Awards for sustainable leadership</p>
+          </div>
+        </article>
+      </Reveal>
+    </div>
+  </div>
+</section>
+
+      <section className="section">
         <div className="wrap split top">
           <div><p className="eyebrow">Why work with WIM?</p><h2 id="why">Shared goals. Practical value.</h2></div>
           <div>
             <Checks items={["Engage with a community focused on professional growth and knowledge-sharing.", "Create opportunities for your people to contribute as mentors, speakers and subject-matter experts.", "Support access to guidance and career development for emerging professionals.", "Collaborate on activities with defined audiences, objectives and outcomes."]} />
-            <Verify>Do not promise access to candidate data, hiring outcomes, exclusivity or measurable impact unless covered by an approved agreement.</Verify>
           </div>
         </div>
       </section>

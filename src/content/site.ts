@@ -105,6 +105,34 @@ export const TEAM_TO_VERIFY = [
   // "Dunia Abdelrahim",
 ];
 
+export type Ambassador = {
+  name: string;
+  role: string;
+  chapter: string;
+};
+
+export const AMBASSADORS: Ambassador[] = [
+  { name: "Rakshit Kapoor", role: "Ambassador", chapter: "India Chapter" },
+  { name: "Mehwish Sarwar", role: "Ambassador", chapter: "GCC Chapter" },
+  { name: "Dr. Elizabeth Kalunda", role: "Ambassador", chapter: "Africa Chapter" },
+  { name: "Marie Chateau", role: "Ambassador", chapter: "France Chapter" },
+  { name: "Aruna Verma", role: "Ambassador", chapter: "UK Chapter" },
+  { name: "Sally Farid", role: "Ambassador", chapter: "Egypt Chapter" },
+];
+
+export type IndustryExpert = {
+  name: string;
+  region: string;
+  specialty: string;
+};
+
+export const INDUSTRY_EXPERTS: IndustryExpert[] = [
+  { name: "Lucie Hallet", region: "UK", specialty: "Legal Recruitment Industry Expert" },
+  { name: "Maria Luiza Pruna", region: "UAE", specialty: "Business Industry Expert" },
+  { name: "Manish Bhatt", region: "UK", specialty: "Marketing Industry Expert" },
+];
+
+
 
 export const MENTEE_JOURNEY = [
   { title: "Apply", text: "Tell us about your background, interests, goals and what you hope to gain from mentoring." },
